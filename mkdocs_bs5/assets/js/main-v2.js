@@ -483,7 +483,7 @@ function Bugster() {
 		isRequestInProgress = true;
 
 		const xhr = new XMLHttpRequest();
-		xhr.open("POST", "https://bugster3.elmah.io/api/docs/ask", true);
+		xhr.open("POST", "https://bugster4.elmah.io/api/docs/ask", true);
 		xhr.setRequestHeader("Content-Type", "application/json");
 		xhr.setRequestHeader("Accept", "text/plain");
 
