@@ -7,6 +7,10 @@ description: Learn how to integrate elmah.io with more than 10,000 online tools 
 
 Zapier is the place to go if you need to integrate two or more online systems. In this article, we use an integration point provided by elmah.io and Zapier called a trigger. A trigger is (as the name suggest) something that triggers an action in Zapier. In the case of elmah.io, the trigger available is when new errors are logged to your log. Actions exist on the other side of the integration and tell Zapier what to do every time a trigger is fired. This guide will show you how to set up the trigger. What action you want to execute when new errors are logged will depend on the tools and workflows used in your organization.
 
+!!! note
+    You can build Zaps with elmah.io from supported AI tools such as ChatGPT and Claude through Zapier. Describe the workflow you want, including what should trigger it and what should happen next. Your assistant can build a Zap that keeps running on Zapier after the chat ends, triggered by an event or a schedule. Zapier handles authentication with each connected app. See <a href="https://docs.zapier.com/zaps/get-started-with-zaps" target="_blank" rel="noopener noreferrer">Zapier's Help Center</a> for current availability, plan requirements, and setup instructions.
+
+
 Create a new account on zapier.com. Then click the *Make a Zap* button. The create new Zap page is shown:
 
 ![Choose a trigger and action](images/choose_a_trigger_and_action2.png)
