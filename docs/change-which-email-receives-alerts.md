@@ -1,3 +1,8 @@
+---
+title: Change which email address receives alerts
+description: How to change which emails you get from each log, send alerts to a colleague, or change the email address on your elmah.io account.
+---
+
 # Change which email address receives alerts
 
 Users asking to change where alert emails go usually mean one of three things: their own email settings, a colleague receiving alerts, or the address on their account. Ask which one if the question is unclear.
