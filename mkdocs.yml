@@ -216,6 +216,7 @@ nav:
     - How to configure API key permissions: how-to-configure-api-key-permissions.md
     - How to enable two-factor login: how-to-enable-two-factor-login.md
     - How to rename a log: how-to-rename-a-log.md
+    - How to delete a log: how-to-delete-a-log.md
     - How to include source code in log messages: how-to-include-source-code-in-log-messages.md
     - How to search custom data: how-to-search-custom-data.md
     - How to get the SQL tab to show up: how-to-get-the-sql-tab-to-show-up.md
