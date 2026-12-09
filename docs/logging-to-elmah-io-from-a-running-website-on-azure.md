@@ -19,13 +19,6 @@ howto_steps:
 
 To enable error logging to elmah.io, you usually install one of our client integrations through PowerShell or Visual Studio and deploy a new version of your website to a web server. Sometimes you need to monitor an already running website or don't want logging logic as part of your repository. Using the elmah.io Site Extension for Azure App Services, error logging can be added to an already running website.
 
-Check out this video tutorial or keep reading for the text version:
-
-<a class="video-box" data-fancybox="" href="https://www.youtube.com/watch?v=R50FCpRtkjc&amp;autoplay=1&amp;rel=0" title="azure-apps-services">
-  <img class="no-lightbox" src="../images/tour/azure-apps-services.jpg" alt="azure-apps-services" />
-  <i class="fad fa-play-circle"></i>
-</a>
-
 To start logging errors from your Azure web application, go to the Azure Portal and select the website you want to monitor. Click the *Extensions* tool:
 
 ![Add Site Extension](images/add-site-extension-v2.png)
@@ -38,7 +31,7 @@ Accept the terms and click the *Add* button. The elmah.io Site Extension is now 
 
 Finally, you need to add your API key ([Where is my API key?](where-is-my-api-key.md)) and log ID ([Where is my log ID?](where-is-my-log-id.md)) to *Application settings*:
 
-![Add API key and log ID to application settings](images/add-api-key-and-log-id-to-application-settings-v2.png)
+![Add API key and log ID to application settings](images/add-api-key-and-log-id-to-application-settings-v3.png)
 
 Make sure to use the app setting names `ELMAHIO_APIKEY` and `ELMAHIO_LOGID`.
 
