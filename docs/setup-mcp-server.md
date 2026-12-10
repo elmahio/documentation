@@ -134,7 +134,7 @@ The API key permission column shows what an [API key](/call-mcp-server-using-api
 
 | Tool | Read | Write | API key permission | Description |
 | --- | :---: | :---: | --- | --- |
-| `users_get_current` | ✔️ |  | None | Fetch the current user details. |
+| `users_get_current` | ✔️ |  | `organization_read` | Fetch the current user details. |
 | `system_get_context` | ✔️ |  | None | Get system information like current date and time. Useful when calculating time intervals. |
 | `organizations_list` | ✔️ |  | `organization_read` | Get a list of all organizations that the current user is a part of. When authenticated as an organization, the current organization is returned. |
 | `organizations_get_details` | ✔️ |  | `organization_read` | Get detailed information about an organization including configuration, subscription, usage statistics, and more. |
