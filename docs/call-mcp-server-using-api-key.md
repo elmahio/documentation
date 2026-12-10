@@ -11,7 +11,7 @@ The elmah.io MCP server supports using an API key as a Bearer token as an altern
 
 ## How it works
 
-You need an elmah.io API key with the appropriate read permissions for the tools you want to call. API keys are managed under your organization settings. See [How to configure API key permissions](/how-to-configure-api-key-permissions/) for details on enabling permissions. If your API key is missing a required permission, the tool will return an error.
+You need an elmah.io API key with the appropriate read permissions for the tools you want to call. API keys are managed under your organization settings. See [How to configure API key permissions](/how-to-configure-api-key-permissions/) for details on enabling permissions. If your API key is missing a required permission, the tool will return an error. The permission each tool needs is listed in [Available tools](/setup-mcp-server/#available-tools). Tools that search messages and change them, like `messages_bot_by_query`, need both `messages_read` and `messages_write`, so a write-only key such as the one you put in a web page can't use them.
 
 Pass your API key in the `Authorization` header as a Bearer token on every request to `https://mcp.elmah.io/mcp`. The server distinguishes API keys from OAuth tokens automatically. Any Bearer token that does not look like a JWT is treated as an API key.
 
