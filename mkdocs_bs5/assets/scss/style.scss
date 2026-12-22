@@ -262,6 +262,17 @@ table .table-light th {
 		}
 	}
 
+	.sun-icon {
+		position: relative;
+		top: 2px;
+		line-height: 0;
+
+		svg {
+			display: block;
+			height: 16px;
+		}
+	}
+
 	.btn-signup-trial {
 		background: 0 0;
 		border: 1px solid #fff;

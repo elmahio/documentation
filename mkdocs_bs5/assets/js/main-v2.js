@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", function() {
 	// Set theme
     setTheme();
     document.querySelector('.mode-switch .btn').addEventListener('click', (e) => {
-        const theme = e.currentTarget.querySelector('i:not(.d-none)').id;
+        const theme = e.currentTarget.querySelector('i:not(.d-none), span:not(.d-none)').id;
         setTheme(theme);
     });
 
@@ -238,10 +238,10 @@ function setTheme(mode) {
     if (mode) {
         localStorage.setItem('bs-theme', mode);
         document.documentElement.setAttribute('data-bs-theme', mode === 'light' ? 'light' : 'darkmode');
-        document.querySelectorAll('button#toggle-theme i').forEach((i) => i.classList.add('d-none'));
+        document.querySelectorAll('button#toggle-theme i, button#toggle-theme span').forEach((el) => el.classList.add('d-none'));
     }
     const modeInverse = localStorage.getItem('bs-theme') === 'light' ? 'dark' : 'light';
-    document.querySelector('button#toggle-theme i#' + modeInverse).classList.remove('d-none');
+    document.querySelector('button#toggle-theme #' + modeInverse).classList.remove('d-none');
     document.querySelector('.mode-switch').classList.remove('d-none');
 }
 

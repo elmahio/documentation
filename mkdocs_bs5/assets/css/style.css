@@ -253,6 +253,15 @@ table .table-light th {
 .navbar .navbar-nav .nav-link:hover {
   color: rgba(255, 255, 255, 0.75);
 }
+.navbar .sun-icon {
+  position: relative;
+  top: 2px;
+  line-height: 0;
+}
+.navbar .sun-icon svg {
+  display: block;
+  height: 16px;
+}
 .navbar .btn-signup-trial {
   background: 0 0;
   border: 1px solid #fff;
