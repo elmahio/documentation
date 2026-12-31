@@ -104,7 +104,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerF
 !!! note
     Make sure to call the `UseElmahIo`-method **after** installation of other pieces of middleware handling exceptions and auth (like `UseDeveloperExceptionPage`, `UseExceptionHandler`, `UseAuthentication`, and `UseAuthorization`), but **before** any calls to `UseEndpoints`, `UseMvc`, `MapRazorPages`, and similar.
 
-That's it. Every uncaught exception will be logged to elmah.io. For an example of configuring elmah.io with ASP.NET Core minimal APIs, check out [this sample](https://github.com/elmahio/Elmah.Io.AspNetCore/tree/main/samples/Elmah.Io.AspNetCore60.Example).
+That's it. Every uncaught exception will be logged to elmah.io.
 
 ## Configuring API key and log ID in options
 
@@ -382,7 +382,7 @@ Check out [How to include source code in log messages](how-to-include-source-cod
 
 #### Remove sensitive form data
 
-The `OnMessage` event can be used to filter sensitive form data as well. In the following example, we remove the server variable named `Secret-Key` from all messages, before sending them to elmah.io.
+The `OnMessage` event can be used to filter sensitive form data as well. In the following example, we remove the form variable named `Secret-Key` from all messages, before sending them to elmah.io.
 
 ```csharp
 builder.Services.AddElmahIo(options =>
@@ -390,10 +390,10 @@ builder.Services.AddElmahIo(options =>
     // ...
     options.OnMessage = msg =>
     {
-        var item = msg.ServerVariables.FirstOrDefault(x => x.Key == "Secret-Key"); 
+        var item = msg.Form.FirstOrDefault(x => x.Key == "Secret-Key"); 
         if (item != null)
         {
-            msg.ServerVariables.Remove(item);
+            msg.Form.Remove(item);
         }
     };
 });
@@ -408,7 +408,7 @@ builder.Services.AddElmahIo(options =>
 {
     // ...
     options.ExceptionFormatter = new DefaultExceptionFormatter();
-}
+});
 ```
 
 Besides the default exception formatted (`DefaultExceptionFormatter`), Elmah.Io.AspNetCore comes with a formatter called `YellowScreenOfDeathExceptionFormatter`. This formatter, outputs an exception and its inner exceptions as a list of exceptions, much like on the ASP.NET yellow screen of death. If you want, implementing your own exception formatter, requires you to implement a single method.
@@ -422,7 +422,7 @@ builder.Services.AddElmahIo(options =>
 {
     // ...
     options.HandledStatusCodesToLog = new List<int> { 400 };
-}
+});
 ```
 
 The list can also be configured through `appsettings.json`:
@@ -448,10 +448,10 @@ builder.Services.AddElmahIo(options =>
 {
     // ...
     options.WebProxy = new System.Net.WebProxy("localhost", 8888);
-}
+}=;
 ```
 
-In this example, the elmah.io client routes all traffic through `http://localhost:8000`.
+In this example, the elmah.io client routes all traffic through `http://localhost:8888`.
 
 ## Install with IExceptionHandler
 
